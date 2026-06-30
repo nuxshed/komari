@@ -1,0 +1,7 @@
+[
+  {"id": "mangadex",    "name": "MangaDex",    "version": "1.4.2", "hue": 260, "meta": "Multi-language · v1.4.2 · 71k+ titles", "enabled": true,  "update": false, "repouri": "https://repo.mangadex.org"},
+  {"id": "comick",      "name": "ComicK",      "version": "0.9.1", "hue": 30,  "meta": "English · v0.9.1 · 42k+ titles",        "enabled": true,  "update": true,  "repouri": "https://repo.comick.fun"},
+  {"id": "weebcentral", "name": "Weeb Central", "version": "2.0.0", "hue": 150, "meta": "English · v2.0.0 · 12k+ titles",       "enabled": true,  "update": false, "repouri": "https://repo.weebcentral.com"},
+  {"id": "batoto",      "name": "Bato.to",     "version": "1.1.0", "hue": 200, "meta": "Multi-language · v1.1.0 · 30k+ titles", "enabled": false, "update": false, "repouri": "https://repo.bato.to"},
+  {"id": "asura",       "name": "AsuraScans",  "version": "1.3.0", "hue": 330, "meta": "English · v1.3.0 · 2k+ titles",         "enabled": true,  "update": true,  "repouri": "https://repo.asurascans.com"}
+]
